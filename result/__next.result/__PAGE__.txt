@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:I[69306,["/_next/static/chunks/c184c41a8d69eee2.js","/_next/static/chunks/9297f09a115410d5.js"],"DashboardClient"]
+4:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/a2dfb6fc5208ab9b.js"],"OutletBoundary"]
+0:{"buildId":"pIcnTjpxEbhHYzop1fEwB","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[#0f172a] text-white","children":["$","$2",null,{"fallback":["$","div",null,{"className":"flex h-screen items-center justify-center text-white","children":"Loading Analysis..."}],"children":["$","$L3",null,{}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/c184c41a8d69eee2.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/9297f09a115410d5.js","async":true}]],["$","$L4",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
